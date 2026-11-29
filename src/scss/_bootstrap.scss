@@ -64,16 +64,16 @@
     ),
     // Use the body text color, so that inverse elements match the page text
     "inverse": (
-        "base": var(--fg-body),
-        "fg": var(--fg-body),
-        "fg-emphasis": var(--fg-body),
-        "bg": var(--fg-body),
-        "bg-subtle": light-dark(var(--gray-100), var(--gray-800)),
-        "bg-muted": light-dark(var(--gray-200), var(--gray-700)),
-        "border": var(--fg-body),
-        "focus-ring": color-mix(in oklch, var(--fg-body) 50%, var(--bg-body)),
-        "contrast": var(--bg-body),
-      ),
+      "base": var(--fg-body),
+      "fg": var(--fg-body),
+      "fg-emphasis": var(--fg-body),
+      "bg": var(--fg-body),
+      "bg-subtle": light-dark(var(--gray-100), var(--gray-800)),
+      "bg-muted": light-dark(var(--gray-200), var(--gray-700)),
+      "border": var(--fg-body),
+      "focus-ring": color-mix(in oklch, var(--fg-body) 50%, var(--bg-body)),
+      "contrast": var(--bg-body),
+    ),
   )
 );
 
