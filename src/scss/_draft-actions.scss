@@ -12,9 +12,9 @@
 }
 
 .btn-submit {
-  width: 25%;
-
   @extend %btn-primary;
+
+  width: 25%;
 }
 
 .btn-copy {

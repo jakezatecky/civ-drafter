@@ -28,10 +28,6 @@
     border: 1px solid var(--structure-border-color);
     border-radius: var(--radius-5);
 
-    @include media-breakpoint-up(lg) {
-      flex-direction: row;
-    }
-
     &:hover,
     &:hover h3 {
       border-color: var(--draft-border-color);
@@ -43,6 +39,10 @@
       @include media-breakpoint-up(lg) {
         margin-top: 0.5rem;
       }
+    }
+
+    @include media-breakpoint-up(lg) {
+      flex-direction: row;
     }
   }
 
@@ -70,10 +70,6 @@
   flex-wrap: wrap;
   gap: 0.5rem;
 
-  @include media-breakpoint-up(lg) {
-    padding: 0 0.5rem;
-  }
-
   > li {
     display: flex;
     align-items: center;
@@ -86,5 +82,9 @@
 
   img {
     margin-right: 0.25rem;
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding: 0 0.5rem;
   }
 }

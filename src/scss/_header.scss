@@ -79,7 +79,10 @@ header {
     background: none;
     border: 0;
     border-radius: 50%;
-    transition: all 0.25s ease-out;
+    transition:
+      color 0.25s ease-out,
+      background-color 0.25s ease-out,
+      transform 0.25s ease-out;
 
     &:hover {
       background: light-dark(var(--gray-200), shade(var(--primary-base), 60%));
